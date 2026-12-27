@@ -1,9 +1,9 @@
 ﻿{
-    "version":  "3.602",
-    "display_version":  "3.602",
-    "data_version":  "2026.12.26",
+    "version":  "3.603",
+    "display_version":  "3.603",
+    "data_version":  "2026.12.27",
     "data_asset_keyword":  "GameData",
-    "min_app_version_for_data":  "3.602",
+    "min_app_version_for_data":  "3.603",
     "app_name":  "D\u0026D Before Keen",
     "github_owner":  "christopherpeades-debug",
     "github_repo":  "D-DBefore",
